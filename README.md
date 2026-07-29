@@ -40,4 +40,4 @@ Açılan pencerede hedef domain/URL'i girip **Taramayı Başlat**'a basmanız ye
 
 - **Veri toplama:** `requests` ile sayfalar indirilir, HTTP başlıkları ve çerezler toplanır — robots.txt kontrolü (isteğe bağlı) `urllib.robotparser` ile yapılır.
 - **Analiz katmanları:** Bazı analizler (Güvenlik Başlıkları, Bot Yönetimi, Teknoloji Tespiti) sadece toplanan veriyi yeniden yorumlar; bazıları (CVE, E-posta, Port, TLS) kendi ayrı bağlantısını (HTTP/DNS/TCP/TLS) açar.
-- Detaylı algoritma ve mimari açıklaması için proje dokümantasyonuna bakılabilir.
+- Detaylı algoritma ve mimari açıklaması için proje dokümantasyonuna bakılabilir
